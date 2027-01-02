@@ -4,6 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>多語聖經 Bibles in Many Languages</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#7a3b1e">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="多語聖經">
 <meta name="description" content="英文欽定本、台語巴克禮、北京官話譯本、委辦譯本，以及用聖經學日文、越南文、印尼文的網站。">
 <style>
 :root{--bg:#faf7f2;--card:#fff;--fg:#2a2420;--mut:#7a6e66;--acc:#7a3b1e;--bd:#e6ddd2}
@@ -99,5 +104,8 @@ footer{text-align:center;color:var(--mut);font-size:13px;padding:20px}
   </div>
 </main>
 <footer>所有網站免費使用。</footer>
+<script>
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js', { scope: './' }).catch(() => {});
+</script>
 </body>
 </html>
