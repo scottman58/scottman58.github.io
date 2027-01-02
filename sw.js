@@ -1,5 +1,5 @@
 // 多語聖經總覽頁：離線支援（先用網路，沒網路才用存檔）
-const VERSION = 'v1.001';
+const VERSION = 'v1.002';
 const CACHE = 'index-' + VERSION;
 const FILES = ['./', 'index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'icon-maskable-512.png', 'apple-touch-icon.png'];
 self.addEventListener('install', e => {
